@@ -44,63 +44,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-- **[Redis Cloud (Redis Enterprise)](https://redis.io)**  
-
-  Fully managed in-memory database and caching cloud featuring active-active geo-distribution, sub-millisecond latency, vector search, and durable AOF/RDB persistence.
-
-
-
-- **[Amazon ElastiCache & MemoryDB](https://amazon.com)**  
-
-  Managed serverless and cluster-based in-memory caching service supporting Valkey, Redis OSS, and Memcached with multi-AZ durability and microsecond read performance.
-
-
-
-- **[Upstash](https://upstash.com)**  
-
-  Serverless, per-request data platform offering HTTP/REST and RESP-compatible Redis/Valkey caching, vector indexes, and durable multi-region storage for edge and serverless runtimes.
-
-
-
-- **[Oracle Coherence & Oracle Persistence Cloud](https://oracle.com)**  
-
-  Enterprise distributed in-memory data grid and stateful persistence framework providing partitioned caching, ACID transactions, and continuous query observability for mission-critical Java/.NET apps.
-
-
-
-- **[Hazelcast Platform (Viridian Cloud)](https://hazelcast.com)**  
-
-  Unified real-time stream processing and distributed in-memory data grid combining ultra-fast key-value caching, SQL querying, and tiered DRAM/NVMe persistence.
-
-
-
-- **[Aerospike Cloud](https://aerospike.com)**  
-
-  Managed real-time NoSQL and Hybrid Memory Architecture (HMA) database delivering predictable sub-millisecond latency at petabyte scale across DRAM, NVMe Flash, and Intel Optane.
-
-
-
-- **[Dragonfly Cloud](https://dragonflydb.io)**  
-
-  Managed cloud service built atop the multi-threaded Dragonfly in-memory datastore, providing 25x higher throughput and lower memory footprint than legacy single-threaded caches.
-
-
-
-- **[Couchbase Capella](https://couchbase.com)**  
-
-  Cloud-native distributed NoSQL database with a built-in memory-first managed cache, SQL++ querying, full-text search, and mobile edge synchronization.
-
-
-
-- **[Momento Cache](https://gomomento.com)**  
-
-  Zero-ops serverless caching service engineered for instant auto-scaling, SDK-first developer ergonomics, and fine-grained per-topic/per-item access control.
-
-
-
-- **[GridGain Cloud (Managed Apache Ignite)](https://gridgain.com)**  
-
-  Enterprise managed in-memory computing and distributed database platform built on Apache Ignite with ACID persistence and high-speed SQL/compute co-location.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon ElastiCache & MemoryDB](https://amazon.com)** | Managed serverless and cluster-based in-memory caching service supporting Valkey, Redis OSS, and Memcached with multi-AZ durability and microsecond read performance. | **$0.012–$0.02/hr** (~$9–$15/mo for `cache.t4g.micro` node) | **750 hrs/mo** of `cache.t3.micro` for 12 months (or **$100–$200** in AWS Free Tier credits for newer accounts) | **~$2T+ Market Cap** (Amazon / AWS ~$100B+ ARR) |
+| **[Oracle Coherence & Oracle Persistence Cloud](https://oracle.com)** | Enterprise distributed in-memory data grid and stateful persistence framework providing partitioned caching, ACID transactions, and continuous query observability for mission-critical Java/.NET apps. | **OCI Compute + BYOL/Marketplace** (starts at **~$0.05/hr** on OCI compute) | **30-day free trial** with **$300** OCI credits + Always Free up to **4 Ampere OCPUs & 24 GB RAM** | **~$400B+ Market Cap** (Oracle) |
+| **[Redis Cloud (Redis Enterprise)](https://redis.io)** | Fully managed in-memory database and caching cloud featuring active-active geo-distribution, sub-millisecond latency, vector search, and durable AOF/RDB persistence. | **$5/month** ($0.007/hr Essentials plan) | **Always Free:** **30 MB** storage, 100 ops/sec, 30 concurrent connections, 5 GB/mo bandwidth | **~$2B Valuation** ($300M+ ARR) |
+| **[Couchbase Capella](https://couchbase.com)** | Cloud-native distributed NoSQL database with a built-in memory-first managed cache, SQL++ querying, full-text search, and mobile edge synchronization. | **$0.15/hr** per node (~$110/mo Basic plan) | **30-day free trial** + **Always Free** tier (1 node, ~8 GB storage, no credit card required) | **~$1.4B Market Cap** ($260.5M ARR) |
+| **[Aerospike Cloud](https://aerospike.com)** | Managed real-time NoSQL and Hybrid Memory Architecture (HMA) database delivering predictable sub-millisecond latency at petabyte scale across DRAM, NVMe Flash, and Intel Optane. | **Custom enterprise sizing** (Enterprise Edition / Cloud) | **60-day free trial** for Enterprise/Graph (or **Always Free** Community Edition up to 8 nodes / 2.5 TB) | **~$500M–$1B Est. Valuation** ($40M–$58M Est. ARR) |
+| **[Hazelcast Platform (Viridian Cloud)](https://hazelcast.com)** | Unified real-time stream processing and distributed in-memory data grid combining ultra-fast key-value caching, SQL querying, and tiered DRAM/NVMe persistence. | **Pay-as-you-go** Cloud Standard (consumption-based) | **14-day free trial** (1 cluster, **512 MB** / 0.5 GiB storage, single member, auto-pauses after 24h idle) | **~$700M Est. Valuation** ($9M–$32M Est. ARR) |
+| **[GridGain Cloud (Managed Apache Ignite)](https://gridgain.com)** | Enterprise managed in-memory computing and distributed database platform built on Apache Ignite with ACID persistence and high-speed SQL/compute co-location. | **$1.98/hr** (Managed Size S `r5.xlarge`) or **$0.11/hr** per attached node | **30-day free trial** for downloadable editions & Nebula cloud sandbox | **$10M–$50M Est. Revenue** ($33.4M+ funding; acquired by MariaDB) |
+| **[Dragonfly Cloud](https://dragonflydb.io)** | Managed cloud service built atop the multi-threaded Dragonfly in-memory datastore, providing 25x higher throughput and lower memory footprint than legacy single-threaded caches. | **$36/month** (Flex tier, prorated hourly per GB) | **Free trial** with **$25 in credits** (~3 GB data store for ~1 month, no credit card required) | **~$60M Est. Valuation** ($21M funding) |
+| **[Momento Cache](https://gomomento.com)** | Zero-ops serverless caching service engineered for instant auto-scaling, SDK-first developer ergonomics, and fine-grained per-topic/per-item access control. | **$0.018/GiB-hour** (~$13/GB-month Flex capacity) | **Always Free** tier up to **50 GB** data transfer/mo on serverless cache (or trial credits on Flex) | **~$6.3M Est. ARR** ($30M funding) |
+| **[Upstash](https://upstash.com)** | Serverless, per-request data platform offering HTTP/REST and RESP-compatible Redis/Valkey caching, vector indexes, and durable multi-region storage for edge and serverless runtimes. | **$0.20 per 100K commands** (Pay-As-You-Go) | **Always Free:** **500K commands/month**, **250 MB** storage, 10 GB/mo bandwidth | **~$1M+ ARR** ($11.9M funding) |
 
 
 
